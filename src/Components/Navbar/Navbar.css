@@ -1,0 +1,14 @@
+ul a.active{
+    border-bottom: 1px solid rgb(147, 32, 241);
+    color: rgb(104, 36, 212);
+}
+div ul a.active{
+   border-bottom: 1px solid rgb(147, 32, 241);
+    color: rgb(104, 36, 212);
+}
+.mybtn {
+  background-color: white; /* Tailwind pink-500 */
+  color: black;
+  /* outline: 0; */
+  border: 0;
+}
